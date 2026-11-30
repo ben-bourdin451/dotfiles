@@ -12,7 +12,11 @@ slides/
 │   └── <deck-name>/
 │       ├── slides.md     # deck entry point
 │       └── assets/       # deck-specific images, snippets, etc.
+└── themes/
+    └── bluehost-ai-tour/ # local Slidev theme, see its README
 ```
+
+Decks use a local theme with `theme: ../../themes/<name>`.
 
 ## Setup
 

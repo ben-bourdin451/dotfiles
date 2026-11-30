@@ -1,0 +1,38 @@
+.bh-speaker-title p {
+  font-size: 20px;
+  line-height: 1.35;
+  color: var(--bh-sky);
+  margin: 12px 0 0;
+  width: 540px;
+}
+
+.slidev-layout .bh-card ol {
+  list-style: decimal;
+  margin: 16px 0 0;
+}
+
+.slidev-layout .bh-card em {
+  color: var(--bh-sky);
+}
+
+.slidev-layout.wide-first .bh-cards {
+  grid-template-columns: minmax(0, 1.7fr);
+}
+
+.slidev-layout.wide-first .bh-card pre.shiki code {
+  font-size: 13px;
+  line-height: 1.45;
+}
+
+.slidev-layout .bh-card pre.shiki {
+  margin: 16px 0 0;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--bh-slate);
+  background: var(--bh-ink) !important;
+}
+
+.slidev-layout .bh-card pre.shiki code {
+  font-size: 11px;
+  line-height: 1.6;
+}

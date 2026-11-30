@@ -1,0 +1,462 @@
+.slidev-layout ol {
+  list-style: decimal;
+  margin: 12px 0 8px;
+}
+
+.slidev-layout ol > li::marker {
+  color: var(--bh-orange);
+  font-weight: 700;
+  font-size: 1em;
+}
+
+.slidev-layout .note {
+  font-size: 11px;
+  line-height: 1.4;
+  color: var(--bh-sky);
+  opacity: 0.85;
+}
+
+/* Hook stats */
+.stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 40px;
+}
+
+.stat {
+  border-top: 3px solid var(--bh-blue);
+  padding-top: 12px;
+}
+
+.stat.hot {
+  border-top-color: var(--bh-orange);
+}
+
+.stat-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--bh-sky);
+  margin-bottom: 14px;
+}
+
+.stat-then {
+  font-size: 22px;
+  font-weight: 500;
+  color: var(--bh-slate);
+  text-decoration: line-through;
+  text-decoration-thickness: 2px;
+  line-height: 1.1;
+}
+
+.stat-now {
+  font-size: 68px;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+}
+
+.stat-delta {
+  margin-top: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--bh-orange);
+}
+
+/* Big statement used on the about slide and the closing beats */
+.slidev-layout .say {
+  font-size: 24px;
+  line-height: 1.4;
+  font-weight: 500;
+  color: #fff;
+}
+
+.slidev-layout .say em {
+  font-style: normal;
+  color: var(--bh-orange);
+}
+
+.cols {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 30px;
+  align-items: start;
+}
+
+.cols-img {
+  grid-template-columns: 300px minmax(0, 1fr);
+  gap: 34px;
+  align-items: center;
+}
+
+/* Stage slides */
+.stage {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+  gap: 28px;
+  align-items: stretch;
+}
+
+.slidev-layout .stage ul {
+  margin: 6px 0 0;
+}
+
+.slidev-layout .stage h3 {
+  font-size: 16px;
+}
+
+.slidev-layout .stage li {
+  font-size: 17px;
+  line-height: 1.5;
+  margin-bottom: 6px;
+}
+
+.stage-side {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.stage-box {
+  border: 1px solid var(--bh-blue);
+  border-radius: 16px;
+  padding: 12px 16px 14px;
+  background: rgba(25, 107, 222, 0.1);
+}
+
+.stage-box.try {
+  border-color: var(--bh-orange);
+  background: rgba(255, 119, 23, 0.08);
+}
+
+.stage-box-label {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--bh-sky);
+  margin-bottom: 4px;
+}
+
+.try .stage-box-label {
+  color: var(--bh-orange);
+}
+
+.slidev-layout .stage-box p {
+  font-size: 17px;
+  line-height: 1.45;
+  color: #fff;
+  margin: 0;
+}
+
+.slidev-layout .stage-box em {
+  font-style: normal;
+  color: var(--bh-sky);
+}
+
+/* Small-team mesh */
+.meshes {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: 0 10px;
+}
+
+/* Roles */
+.roles .bh-cards {
+  height: 200px;
+}
+
+.plan .bh-cards {
+  height: 250px;
+}
+
+.slidev-layout.roles .bh-card p,
+.slidev-layout.plan .bh-card p {
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.slidev-layout.plan .bh-card p {
+  font-size: 17px;
+}
+
+.slidev-layout.roles .bh-card p strong,
+.slidev-layout.plan .bh-card p strong {
+  display: block;
+  font-size: 19px;
+  margin-bottom: 4px;
+}
+
+.slidev-layout.plan .bh-card p strong {
+  font-size: 21px;
+  line-height: 1.25;
+  margin-bottom: 14px;
+}
+
+.slidev-layout.roles .bh-num,
+.slidev-layout.plan .bh-num {
+  font-size: 22px;
+  margin-bottom: 2px;
+}
+
+.mix {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+  margin-top: 26px;
+  font-size: 16px;
+}
+
+.mix div {
+  border-left: 3px solid var(--bh-orange);
+  padding-left: 10px;
+  color: var(--bh-mist);
+}
+
+.mix b {
+  display: block;
+  color: #fff;
+}
+
+/* Lessons */
+.slidev-layout.lessons .bh-cards {
+  height: 250px;
+}
+
+.slidev-layout.lessons .bh-card p {
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+.slidev-layout blockquote {
+  border-left: 3px solid var(--bh-orange);
+  background: none;
+  padding: 2px 0 2px 14px;
+  margin: 0 0 14px;
+}
+
+.slidev-layout blockquote p {
+  font-size: 17px;
+  line-height: 1.45;
+  color: #fff;
+}
+
+.slidev-layout .cite {
+  font-size: 12px;
+  color: var(--bh-sky);
+}
+
+.slidev-layout .cols-img p {
+  font-size: 15px;
+  line-height: 1.45;
+}
+
+.slidev-layout.about ul {
+  margin-top: 10px;
+}
+
+.slidev-layout.about li {
+  font-size: 22px;
+  line-height: 1.4;
+  margin-bottom: 22px;
+}
+
+.bh-speaker-title p {
+  font-size: 20px;
+  line-height: 1.35;
+  color: var(--bh-sky);
+  margin: 12px 0 0;
+  width: 540px;
+}
+
+.milestones {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 24px;
+  margin-top: 76px;
+}
+
+.slidev-layout .milestones .bh-num {
+  font-size: 24px;
+  line-height: 1.2;
+}
+
+.milestones .when {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--bh-sky);
+  margin: 2px 0 14px;
+}
+
+.slidev-layout .milestones p {
+  font-size: 16px;
+  line-height: 1.4;
+  margin: 0 0 8px;
+}
+
+.slidev-layout .milestones p strong {
+  display: block;
+  font-size: 17px;
+  line-height: 1.3;
+}
+
+.milestones .now .when {
+  color: var(--bh-orange);
+}
+
+/* Card text sized for a main stage */
+.slidev-layout .bh-card p,
+.slidev-layout .bh-card li {
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+.slidev-layout .bh-cards-2 .bh-card p,
+.slidev-layout .bh-cards-2 .bh-card li {
+  font-size: 19px;
+}
+
+.slidev-layout .bh-card li {
+  margin-bottom: 6px;
+}
+
+.slidev-layout.loops .bh-card .bh-card-title {
+  margin-bottom: 14px;
+}
+
+.slidev-layout.loops .bh-card p {
+  color: var(--bh-sky);
+}
+
+.slidev-layout.loops .bh-card ul {
+  margin-top: 10px;
+}
+
+.slidev-layout.loops .bh-card li {
+  font-size: 15px;
+  line-height: 1.4;
+}
+
+/* Highlighted card */
+.bh-card.hot {
+  border-color: var(--bh-orange);
+}
+
+.slidev-layout .bh-card.hot .bh-card-title {
+  color: var(--bh-orange);
+}
+
+/* Closing question under "Thank you" */
+.slidev-layout.closing .end-sub {
+  position: absolute;
+  left: -13px;
+  top: -104px;
+  width: 860px;
+  font-size: 24px;
+  line-height: 1.3;
+  color: var(--bh-sky);
+}
+
+/* Westrum */
+.westrum .bh-cards {
+  height: 230px;
+}
+
+.slidev-layout.westrum .bh-card .kicker {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--bh-sky);
+  margin-bottom: 18px;
+}
+
+.slidev-layout.westrum .bh-card h3 {
+  font-size: 20px;
+  line-height: 1.25;
+  font-weight: 600;
+  color: #fff;
+  margin: 0 0 12px;
+}
+
+.slidev-layout.westrum .bh-card.hot h3 {
+  color: var(--bh-orange);
+}
+
+.slidev-layout.westrum .bh-card p {
+  font-size: 16px;
+  line-height: 1.45;
+}
+
+/* Full-bleed image */
+.slidev-layout.bleed {
+  padding: 0;
+}
+
+.slidev-layout.bleed .bleed-img {
+  position: absolute;
+  left: 50%;
+  top: 14px;
+  height: 490px;
+  transform: translateX(-50%);
+  border-radius: 12px;
+}
+
+.slidev-layout.bleed .cite {
+  position: absolute;
+  right: 35px;
+  bottom: 24px;
+}
+
+/* People at the edge */
+.edge-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 60px minmax(0, 1fr);
+  align-items: center;
+  margin-top: -6px;
+}
+
+.edge-side {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.edge-arrow {
+  font-size: 40px;
+  color: var(--bh-orange);
+  text-align: center;
+  padding-bottom: 50px;
+}
+
+.edge-img {
+  height: 260px;
+  border-radius: 12px;
+}
+
+/* Legible */
+.legible .bh-cards {
+  height: 200px;
+}
+
+.slidev-layout.legible .bh-card p {
+  font-size: 17px;
+  line-height: 1.5;
+}
+
+/* Bolted on vs built around */
+.slidev-layout.bolted th {
+  font-size: 18px;
+  padding: 12px 14px;
+}
+
+.slidev-layout.bolted td {
+  font-size: 17px;
+  padding: 14px;
+}

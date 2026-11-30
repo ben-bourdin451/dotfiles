@@ -1,0 +1,24 @@
+{
+  "name": "slidev-theme-bluehost-ai-tour",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Slidev theme extracted from the Bluehost Small Business AI Builder Tour 2026 speaker template",
+  "keywords": [
+    "slidev-theme",
+    "slidev"
+  ],
+  "engines": {
+    "slidev": ">=v52.0.0"
+  },
+  "slidev": {
+    "colorSchema": "dark",
+    "defaults": {
+      "canvasWidth": 960,
+      "aspectRatio": "16/9",
+      "fonts": {
+        "sans": "Poppins",
+        "provider": "none"
+      }
+    }
+  }
+}
