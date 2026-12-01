@@ -19,11 +19,21 @@ image: /speaker.jpg
 A hands-on guide to agents, skills and loops
 
 <!--
-15:30, Lynn Boardroom. There's no countdown clock in here, so keep your own time. The event team gives a 5-minute warning.
+Welcome!
 
-Get people into groups of three to five before you start. If the room is small, one group is fine and the follow-ups become a conversation.
+I hope you've been enjoying the talks and content today.
 
-Set expectations in one breath: this isn't a talk. Five minutes from me, then three exercises. Each one is six minutes in your group, then we hear from each table and I show you how I'd do it. No laptop needed.
+Today we'll be talking about how to 'stop re-explaining yourself'.
+
+By the end of this session you should walk away with a bunch of ideas and a hands-on guide for agents, skills and loops.
+
+Get into groups of three to five.
+(If the room is small, one group is fine and the follow-ups become a conversation)
+
+This isn't a talk.
+
+5 minutes from me, then three exercises.
+Each one is 6 minutes in your group, then we hear from each table and I show you how I'd do it. No laptop needed.
 
 Plan:
 - 0:00 to 0:05: the problem and the three ways
@@ -66,11 +76,15 @@ The setup tax adds up faster than you think.
 </Cards>
 
 <!--
-Ask for hands: who has typed "I run a small business that…" into ChatGPT more than once this week?
+This is what we're going to be solving today
 
-The point to land: the model isn't the bottleneck. What it knows about you is. A brilliant new hire with no context still writes a generic email.
+Raise your hand if you've had to give an AI context into your prompts more than once this week? e.g.  "I run a small business that…"
 
-Everything today is about writing that context down once, so you never type it again.
+The model isn't the bottleneck. What it knows about you is.
+
+A brilliant new hire with no context still writes a generic email.
+
+This session is about how to write that context down once, so you never have to type it again.
 -->
 
 ---
@@ -108,13 +122,11 @@ Let it keep going without you: a trigger, a job and a check, so the work happens
 </Cards>
 
 <!--
-Each one builds on the last: a skill works better when it can read your context, and a loop is a skill that runs on a schedule.
+This is what we'll cover today.
 
-Each block is 15 minutes: six in your group, then each table shares, then I show how I'd do it.
+[explain slide]
 
-If people join partway through, flip back to this slide. It's the whole session in one picture.
-
-Don't explain the jargon in depth here. Each exercise does that.
+Each one builds on the last: a skill works better when it can read your context, and a loop will re-use 1 or multiple skills.
 -->
 
 ---
@@ -146,14 +158,9 @@ Choose the one that matches how you use AI today.
 </Cards>
 
 <!--
-Start the six minutes. Walk the tables.
+A "shadow" is someone who follows you around on their first day.
 
-A "shadow" is someone who follows you around on their first day. What would you tell them before lunch?
-
-Everyone does steps 1 to 3. The levels are where they take it, so tell people to pick the one that matches how they use AI today. Mixed tables are fine, and often better.
-- Novice: open your general instructions and your project instructions. Most people find them empty or a year out of date.
-- Intermediate: how are your chats and projects organised? One per client, per area, or one big pile?
-- Advanced: sketch the folder. This previews the next slide, so their sketch is a good one to hear first.
+How would you explain your business and what you do to them?
 
 If a table is stuck, ask:
 - What do customers ask you every single week?
@@ -161,11 +168,9 @@ If a table is stuck, ask:
 - What do you always add to an AI's first draft?
 - What's in your head that isn't written down anywhere?
 
-What to listen for: lists full of tasks ("answer emails") rather than knowledge ("we never discount below 10%", "our customers are mostly landlords"). Nudge them towards facts, rules and tone.
+Nudge them towards facts, rules and tone.
 
-The best answers are usually the unwritten rules: "we always call before we email a new client", "never promise a date in the first reply".
-
-At five minutes, give a one-minute warning.
+The best answers are usually the unwritten rules, e.g. "never promise a date in the first reply".
 -->
 
 ---
@@ -205,17 +210,9 @@ my-business/
 </Cards>
 
 <!--
-First: one table at a time, top three each, about a minute per table. Map their answers onto the files as they go: "that's faqs.md", "that's the voice guide".
+The folder is the end state after a month. On day one it's empty files, and that's fine.
 
-Then this slide. The folder is the end state after a month. On day one it's empty files, and that's fine.
-
-"Reads and writes to" is the point of the wiki: the AI doesn't just read these files, it keeps them up to date. New client facts go into customers/, each day goes into daily-notes/.
-
-AGENTS.md is read first, every time: standing instructions, plus a short index of what's in the folder. Claude Code looks for CLAUDE.md, so a one-line CLAUDE.md that says "read AGENTS.md" covers both.
-
-team/ matters for anyone inside a bigger company: who your boss is, who reports to you, who to ask for what.
-
-The 'work' tab is the mode where the AI works on a folder on your computer, so it can read and update these files itself.
+"Reads and writes to" is the point of the wiki: the AI doesn't just read these files, it keeps them up to date. New client facts go into customers/, each day goes into daily-notes/
 
 The voice guide is the difference between "sounds like AI" and "sounds like me". Tell them to skim it and fix it, because it will sometimes overfit to a couple of emails.
 -->
@@ -250,22 +247,18 @@ Choose the one that matches how you use AI today.
 </Cards>
 
 <!--
-Start the six minutes.
-
-Levels:
-- Novice: describe the task in a paragraph and attach two or three past examples.
-- Intermediate: add what good and bad look like. A strong example and a weak one side by side, and why.
-- Advanced: evals. A handful of test cases with known good answers, and a grade. Rerun them after every change to the skill, and keep the change only if the score goes up.
-
-Ideas if a table is stuck: replying to a refund request, turning an enquiry into a quote, writing up a finished job as a case study, onboarding a new client, the weekly report for your boss.
+Tasks and deliverables as skills
 
 "Regularly" is loose: anything they've explained more than twice, to a person or to an AI, counts.
 
-One task per group is plenty. Let them argue about whose to pick; that conversation is half the value.
+Ideas if a table is stuck:
+- replying to a refund request
+- turning an enquiry into a quote
+- writing up a finished job as a case study
+- onboarding a new client
+- the weekly report for your boss
 
-What to listen for: descriptions that are too vague ("be professional") or too long. Push for the things only they would know: "always include a number in the result", "never use the client's logo without asking".
-
-Step 2, the situation, is the part people skip. It matters: it becomes the "use when" line, which is how the AI decides to reach for this skill instead of winging it.
+The title and situation matters: it becomes the "use when" line, which is how the AI decides to reach for this skill
 -->
 
 ---
@@ -306,17 +299,7 @@ Use when a project is finished and the client is happy.
 </Cards>
 
 <!--
-First: each group reads out its task. Point out that each one is already a skill. All that's missing is saving it as a file.
-
-The first card is a real skill: the name is the headline, the "use when" line is the description, and the steps are the steps. That's all a skill is.
-
-Steps 1 and 5 are the "worked examples and grades" from the title. It reads your best past case studies before it starts, and grades its own draft against them before you ever see it.
-
-You don't write skills from scratch. You do the job once with the AI, then ask it to write the skill while the steps are still fresh. Project skills live with one project; user skills follow you everywhere.
-
-The third card is the one that makes it improve. You're better at editing than at specifying, so rewrite the draft, then ask what the skill should change about itself. Version one is a draft; version three or four is good.
-
-Pruning: as models improve, old instructions turn into noise. Reread your skills every few months and delete what it would do anyway.
+Each task is already a skill. All that's missing is saving it as a file.
 -->
 
 ---
@@ -349,27 +332,20 @@ Choose the one that matches how you use AI today.
 </Cards>
 
 <!--
-Start the six minutes.
+Let's design some loops together
 
-Levels:
-- Novice: a simple recurring task on a schedule, with a write-back.
-- Intermediate: a job that touches at least two sources, like email plus calendar, or analytics plus your customer list. In Claude and ChatGPT these are called connectors; MCP is the technical name.
-- Advanced: add a judge. A second model scores the work against a rubric ("score this reply out of 10 as a picky customer"), and the loop stops at a score you set or after a few tries.
+Triggers
+- time
+- event, e.g. a new email arriving.
 
-The trigger is usually a time, since that's what scheduled tasks do. It can also be an event, like a new email arriving.
+Prompts for anyone stuck:
+- what do you do every week but don't want to?
+- What falls apart the moment the week gets busy?
+- What would you want to be told on a Friday afternoon?
 
-Ideas if a table is stuck:
-- Every morning: clear out the junk and draft the replies that matter
-- Every evening: review my day and tell me one thing to do better
-- Every Monday: list unpaid invoices and draft the chasers
-- After every job: ask for a review and log the reply
-- Every Friday: suggest one improvement to how we work
+The common failure is a reminder with no write-back: "remind me to post on Instagram".
 
-The common failure is a reminder with no write-back: "remind me to post on Instagram". Push on "what changes as a result?" when you hear one.
-
-Prompts for anyone stuck: what do you do every week but don't want to? What falls apart the moment the week gets busy? What would you want to be told on a Friday afternoon?
-
-Ask each group to aim for two or three rough loops rather than one perfect one.
+Push on "what changes as a result?"
 -->
 
 ---
@@ -415,17 +391,13 @@ Compare our analytics and best channels with our ideal customer. Suggest one cha
 </Cards>
 
 <!--
-First: hear from each table. For each loop, ask for the trigger, the job and the write-back out loud.
+Here are 4 loops you can steal.
 
-Then these four, from most frequent to least:
-- Inbox sweep: the easy win. Archive the noise, draft the replies that matter, and never send on its own. The write-back is what makes it improve: every question it couldn't answer becomes an FAQ you fill in once.
-- Daily coach: needs your meeting transcripts and your email. Ask for one or two suggestions, not a report card, or you'll stop reading it within a week.
-- Growth experiments: runs on the context from exercise 1. One experiment a week, not a strategy deck. Over time experiments/ becomes your record of what actually worked.
-- New channels: monthly, and it needs your analytics. Its idea goes into experiments/, so the Monday loop picks it up. Loops feeding loops.
+[slides]
 
-The shift to land: you stop being the person who prompts, and become the person who decides what "done" means.
+You stop being the person who prompts, and become the person who decides what "done" means.
 
-Setup: these are scheduled tasks, but most need connectors for email, calendar or analytics. Without them, the loop can suggest but can't act or measure.
+Most need connectors for email, calendar or analytics. Without them, the loop can suggest but can't act or measure
 
 For advanced groups: any of these can take a judge and a stop. For example, end the growth experiment early if it isn't working by Wednesday.
 -->
@@ -444,5 +416,5 @@ x.com/ben_bourdin
 <!--
 Thank everyone for coming. Point at the two links: connect on LinkedIn or message on X if they want the slides.
 
-Mention the happy hour from 17:30 if anyone wants to carry on the conversation.
+I'll be hanging around until 5.30 if anyone wants to chat.
 -->
