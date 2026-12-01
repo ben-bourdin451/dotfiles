@@ -13,3 +13,4 @@ decks/**/dist/
 /about-me.md
 /work-with-me.md
 /assets/
+.wrangler/

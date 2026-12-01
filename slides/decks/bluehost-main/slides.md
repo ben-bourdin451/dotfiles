@@ -23,10 +23,15 @@ How we rebuilt Superthread around AI
 <!--
 Hello everyone!
 
-Today I'll be talking about how to become an AI native organisation.
+Today I'll be talking about becoming AI native and how we rebuilt Superthread around AI.
 
-Raise your hand if you are excited to be here and talk about AI (everybody should have their hand up)
-Who is feeling anxious?
+I assume all of you are here because you are excited about AI and all the possibilities it unlocks.
+
+But there's a question that gets asked less often. Raise your hand if it also makes you feel anxious?
+
+I'm not surprised, there's a lot of anxiety inducing content out there about how far behind you are.
+
+A lot of it is click-bait but there is usually a grain of truth.
 -->
 
 ---
@@ -46,25 +51,21 @@ eyebrow: Becoming AI-native
 </Card>
 <Card title="It does mean">
 
-- You use the latest tools, every day
-- The work runs through AI, not around it
+- You are a knowledge worker
+- You leverage AI tools
+- Built it so AI does real work
 
 </Card>
 </Cards>
 
 <!--
-There's a lot of anxiety inducing content out there about how you could have already automated your business and now be living in a beach resort working 2h a day.
-
-Obviously most of it is hyperbole and click-bait.
-
-Today I'll try to demystify this. I'm here to tell you that, contrary to popular belief, your business can become AI native even if it was started pre-2022 and that just because you start a new company in 2026 it doesn't automatically make it AI native.
-
+Today I'll try to demystify this. I'm here to tell you that, contrary to popular belief, your business can become AI native even if it was started pre-2022 and that just because you start a new company in 2026 it doesn't automatically make you AI native.
 
 Ok so what does AI native actually mean?
 
-"It doesn't mean you have to build AI products. A bakery can be AI-native. So can an accountant."
+It doesn't mean you have to build AI products. An accountant can be AI-native. You just have to be a knowledge worker.
 
-"It does mean you're using the latest tools, and you've built the business so they can do real work."
+It does mean you're leveraging AI, and you've built the business so they can do real work.
 -->
 
 ---
@@ -78,15 +79,18 @@ class: about
 - **15 years** of engineering at startups
 - **1x founding engineer** $0 -> $4M ARR
 - **1x founder** CTO at Superthread
+- Building **40 apps in 40 days**
 
 <!--
 Before we dive in I'll give you a brief overview about me.
 
-After a dozen years of experience you stop counting but it's around 15 working as an engineer in early stage companies.
+I have 15 years of experience working as an engineer in early stage companies. Probably more but after a dozen years you stop bothering to count.
 
-My 2nd job was founding engineer at a startup that grew from pre-product to four million in a few years.
+My 2nd job was founding engineer at a startup that grew from pre-product to $4M million in a few years.
 
 For the last five years I've been building my own company as CTO.
+
+I'm also using my AI knowledge and skills to build 40 apps in 40 days. Come and grab me after the talk if you're curious about this.
 -->
 
 ---
@@ -145,21 +149,21 @@ Runs in the background: coordinates tasks, keeps long-term memory and shares kno
 </div>
 
 <!--
-Superthread started in 2021, before LLMs were any good.
+Superthread started in 2021, 1 year before ChatGPT came out.
 
-The pitch was simple: Jira sucks, so let's build something super fast and easy to use.
+The pitch was simple: everyone hates Jira, so let's build something super fast and easy to use.
 
-Linear beat us to the punch so we added docs.
+Linear beat us to the punch so we added docs to enable better collaboration between product and engineering.
 
-22-23 was a weird time. Market was shrinking, no-one was buying anything so we decided to become the 'all in 1 workspace'.
+In 23 we added meeting notes and became the 'all in 1 workspace'.
 
-In 2024 AI hit the inflection point. We added MCP so AI could plug straight into Superthread, and agents started doing real work inside it.
+At the end of 2024 AI hit an inflection point. We added MCP so AI could plug straight into Superthread, and agents started doing real work inside it.
 
 Today most of what Superthread does happens in the background: coordinating tasks between agents, keeping long-term memory and sharing knowledge across the team.
 
-Our product exists to move information between people. That's exactly the job AI is taking over, so we had to fundamentally change the product.
+Our product exists to move information between people and agents.
 
-I am fortunate to be building a product for team collaboration during this AI transformation; it's put me at the centre of it.
+I have been very fortunate to build in this space. It's forced me to think deeply about how humans and agents interact in everyday workflows.
 -->
 
 ---
@@ -207,7 +211,7 @@ layout: section
 Knowledge sharing within an organisation
 
 <!--
-let's begin with talking about the flow of information within organisations
+let's begin with a bit of theory and talk about the flow of information within organisations
 -->
 
 ---
@@ -227,11 +231,13 @@ eyebrow: Flow of information
 <div class="note mt-6 text-center" style="font-size: 14px">Lines = n × (n − 1) ÷ 2</div>
 
 <!--
-This is something I used to care about a lot when scaling and structure companies. It's still relevant today, albeit less so at small companies.
+This is something I used to think about a lot when scaling and structure companies.
 
-Nothing new. If you paid attention to Amazon's journey, Bezos talks a lot about this, but seeing it here is where it really hits home.
+Nothing new. If you paid attention to Jeff Bezos, he talks about this a lot.
 
-I mean look at 10 people, how do you expect them to communicate effectively.
+But it didn't really hit home until I saw this graph.
+
+I mean look at how fast this scales and communication degrades.
 -->
 
 ---
@@ -245,13 +251,16 @@ class: bleed
 <!--
 So of course we create structures in an attempt to organise the chaos.
 
+You'll likely recognise this comic.
+
 The oldest example are armies, which are traditionally strict hierarchy where information travels along top down.
 
 When Russia invaded Ukraine, decisions went up the chain and orders came back down. Slowly.
 
-Ukraine had spent years moving away from this Soviet hierarchy to what NATO calls mission command: give small units the goal, and let them decide how.
+Ukraine had spent years moving away from this Soviet hierarchy to what NATO calls mission command: give small units a goal, and let them decide how they get there.
 
-I don't want to get too political and of course this conflict is extremely complex and nuanced but the general idea is that the units at the edge didn't need to wait for orders. They had the goal and the same picture as everyone else. They were empowered to make decisions and act quickly, to devastating effect.
+Of course this conflict is extremely complex and nuanced but the general idea is that the units at the edge didn't need to wait for orders.
+They had the goal and the same picture as everyone else. They were empowered to make decisions and act quickly.
 -->
 
 ---
@@ -294,12 +303,12 @@ Bad news travels fast. When something fails, everyone asks what we can learn.
 <!--
 So the real question you have to ask yourself is: What type of company do you want to be?
 
-This is Ron Westrum's model. He defines 3 types, centered around how information travels:
+This is another famous model by Ron Westrum. He defines 3 types of company, centred around how information travels:
 - you can either shoot the messenger, and promote a blame culture.
 - you can ignore the messenger and be very bureaucratic, rigid, top-down, process-driven.
 - you can thank the messenger, share it company-wide and instill continuous learning.
 
-Btw if you're wondering, this isn't opinion. Google's DORA tested it across tens of thousands of people, and found generative companies performed better.
+Google tested it on thousands of real people and found, not surprisingly, that generative companies performed better.
 
 This is really the crux because changing culture is insanely hard. That's why most people say you can't become AI native.
 -->
@@ -313,7 +322,9 @@ layout: section
 AI can carry what the business knows
 
 <!--
-Here is the answer. Once you have a generative culture, AI can replace the wires and amplify the signal.
+Great, theory over. I'll give you the final answer now in 1 sentence.
+
+Once you have a generative culture, AI can replace the wires and amplify the signal.
 -->
 
 ---
@@ -376,12 +387,9 @@ To really drill this in, here are more examples of how this materialises and key
 
 In a normal company, what the business knows is spread across its people and the process.
 
-In the new model, it's all written down where the AI can read it, and every person and every agent has access to it."
+In the new model, it's all written down where the AI can read it, and every person and every agent has access to it.
 
 Everyone is building and talking about company brain. It's just a database.
-
-There was a March tweet by Karpathy about how "You can't fork classical orgs, like Microsoft, but you'll be able to fork agentic orgs." (Andrej Karpathy, March 2026).
-By forking here he means you'll be able to literally copy-paste companies inner workings and knowledge.
 -->
 
 ---
@@ -396,14 +404,16 @@ eyebrow: Replace the wires
 </div>
 
 <!--
-Here is where the self-improvement layer comes in.
+Great so how do you build it?
+
+You need to think about the following layers
 
 - It starts with a signal (email, order, review, etc...)
 - Tools can qualify, amplify and act on the signal with extra context, e.g. fetching additional data or filtering noise
 - We obviously still need guardrails and an audit trail so it can act independently
 - Verification improves the quality and can also act as a final gate when stakes are high
 
-Each layer can be improved and feed back into the system as it runs.
+The key is that each layer can be improved and feed back into the system as it runs. It improves over time and can eventually self-improve.
 -->
 
 ---
@@ -415,44 +425,41 @@ class: loops
 ## Start with a signal you already have
 
 <Cards>
-<Card title="Reduce inbound support">
+<Card title="Reduce tickets">
 
 Your help page gets better every night.
 
-- Reads the day's support emails
+- Read support emails
 - Spots answers that were wrong or missing
 - Updates the help page; new policy waits for you
-- Checks whether the same question comes back
 
 </Card>
-<Card title="Codified knowledge">
+<Card title="Triage inbound">
 
-Your best people's advice, available to everyone.
+Sort all inbound requests.
 
-- Records what your best people say on calls
-- Pulls out the advice that works
-- Rewrites the playbook; you approve changes weekly
-- New hires ask the playbook, not you
+- Feature requests inform product directly
+- Agents with access to your codebase get fixed automatically
+- Alerts and telemetry automatically rolls back bad deploys
 
 </Card>
-<Card title="Growth experiments">
+<Card title="Rote maintenance">
 
-Models are great for A/B tests & hill climbing
+Focus on high-impact work.
 
-- Pick a metric
-- Define an experiment
-- Implement and track.
-- Bin it if it doesn't move the needle
-- Repeat every week
+- Dependency upgrades
+- Security findings
+- Code scanner issues
+- Error monitoring alerts
 
 </Card>
 </Cards>
 
 <!--
-Here are 3 concrete examples:
+Here are 3 concrete examples that we implemented at Superthread.
 1. First is quite simple. Looks at support tickets and improves your help pages or site with FAQs
-2. Pull out learnings from won deals
-3. Growth expirements
+2. A triage agent will be one of the first things you'll need to build
+3. Automating rote maintenance will eventually free-up a lot of time
 -->
 
 ---
@@ -464,7 +471,7 @@ layout: section
 The work a model can't do
 
 <!--
-so will you be out of a job?
+so what work is left for people?
 -->
 
 ---
@@ -486,11 +493,14 @@ class: edge
 </div>
 
 <!--
-14 people, 91 lines. Everyone trying to stay in sync with everyone else
+Turns out Apple from the comic had it correctly.
 
-On the right is Apple. In the comic, the dot in the middle is Steve Jobs (not the only company that is run like this; a few others will come to mind).
+The dot in the middle is Steve Jobs (not the only company that is run like this; a few others will come to mind).
 
 In an AI-native company, the dot in the middle is the system: all the business knowledge is written down feeding the edges
+
+Karpathy said  "You can't fork classical orgs, like Microsoft, but you'll be able to fork agentic orgs." (Andrej Karpathy, March 2026).
+By forking here he means you'll be able to literally copy-paste companies inner workings and knowledge.
 
 What's left for people is what a model can't do: trust, taste, judgement, reading the room, and the calls where the stakes are high.
 -->
@@ -629,8 +639,6 @@ We've already discussed this put here it is again simply put.
 - Leave a trail
 
 AI only knows what you've written down.
-
-You do need to come up with a way to organise and call upon this information. Each company is slightly different.
 -->
 
 ---
@@ -681,7 +689,7 @@ No committees or management.
 
 2: Invest in your people. Promote sharing of information
 
-3: Build working prototypes, not decks.
+3: Get everyone building.
 
 4: Every initiative needs one named owner. That's what makes it work: give your people the goal, the context, and the authority to act.
 -->

@@ -45,6 +45,17 @@ Export to PDF (needs `pnpm add -D playwright-chromium` first):
 pnpm export decks/hello-slidev/slides.md
 ```
 
+## Hosting
+
+The Bluehost talks are served at https://bourdin.dev/bluehost-main and https://bourdin.dev/bluehost-breakout (landing page at `/talks`) from a Cloudflare Worker in the personal account. `site/build.sh` builds each deck under `/<deck>/` and patches Slidev's next-slide path, which otherwise doubles the base (`/deck/deck/2`). `wrangler.jsonc` pins the account:
+
+```bash
+./site/build.sh
+env -u CLOUDFLARE_API_KEY -u CLOUDFLARE_EMAIL npx wrangler deploy --profile personal
+```
+
+Unset the env credentials: they override `--profile` and point at the Superthread account.
+
 ## New deck
 
 ```bash

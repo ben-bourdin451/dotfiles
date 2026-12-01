@@ -1,0 +1,7 @@
+{
+  "name": "talks",
+  "account_id": "18de1b3daa29870b0d9486916d9bfc7d",
+  "compatibility_date": "2026-11-30",
+  "routes": [{ "pattern": "bourdin.dev", "custom_domain": true, "zone_name": "bourdin.dev" }],
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" }
+}
